@@ -193,6 +193,7 @@ nav .container {
     padding: 180px 0 100px;
     position: relative;
     overflow: hidden;
+    background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.8)), url('assets/hero-main.png') center/cover;
 }
 
 .hero-orb {
