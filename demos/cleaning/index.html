@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pristine Homes | Professional Cleaning Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2196f3;
+            --secondary: #4caf50;
+            --bg-light: #f8f9fa;
+            --text-dark: #1a1a1a;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Sora', sans-serif; color: var(--text-dark); background: var(--white); line-height: 1.6; }
+
+        h1, h2, h3 { font-family: 'Outfit', sans-serif; font-weight: 800; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+        /* Nav */
+        nav { background: var(--white); padding: 1.5rem 0; border-bottom: 1px solid #eee; position: sticky; top: 0; z-index: 100; }
+        nav .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+
+        .btn { padding: 0.8rem 2rem; border-radius: 50px; font-weight: 700; text-decoration: none; transition: var(--transition); display: inline-block; }
+        .btn-primary { background: var(--primary); color: #fff; }
+        .btn-primary:hover { background: #1976d2; transform: translateY(-2px); }
+
+        /* Hero */
+        .hero {
+            padding: 100px 0;
+            background: linear-gradient(to right, rgba(255,255,255,0.9), rgba(255,255,255,0.6)), url('../../cleaning_hero_1777314692162.png') center/cover;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+        .hero h1 { font-size: 4.5rem; margin-bottom: 1.5rem; color: #0d47a1; }
+        .hero p { font-size: 1.25rem; max-width: 600px; margin-bottom: 2.5rem; color: #555; }
+
+        /* Trust Bar */
+        .trust-bar { background: var(--bg-light); padding: 2rem 0; text-align: center; border-bottom: 1px solid #eee; }
+        .trust-bar .container { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 2rem; }
+        .trust-item { font-weight: 600; color: #666; display: flex; align-items: center; gap: 0.5rem; }
+
+        /* Services */
+        section { padding: 100px 0; }
+        .section-header { text-align: center; margin-bottom: 4rem; }
+        .section-header h2 { font-size: 3rem; margin-bottom: 1rem; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+        .service-card { padding: 3rem; background: var(--bg-light); border-radius: 20px; transition: var(--transition); border: 1px solid #eee; }
+        .service-card:hover { transform: translateY(-10px); background: #fff; box-shadow: 0 20px 40px rgba(0,0,0,0.05); border-color: var(--primary); }
+        .service-card h3 { margin: 1rem 0; font-size: 1.5rem; }
+        .service-card .icon { font-size: 2.5rem; color: var(--primary); }
+
+        /* How it works */
+        .how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4rem; text-align: center; }
+        .step { position: relative; }
+        .step-num { width: 50px; height: 50px; background: var(--primary); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-weight: 800; font-size: 1.2rem; }
+
+        /* CTA */
+        .cta-section { background: var(--primary); color: #fff; padding: 80px 0; text-align: center; }
+        .cta-section h2 { font-size: 3.5rem; margin-bottom: 2rem; }
+
+        footer { padding: 60px 0; background: #fafafa; border-top: 1px solid #eee; }
+
+        @media (max-width: 900px) {
+            .hero h1 { font-size: 3rem; }
+            .services-grid { grid-template-columns: 1fr 1fr; }
+            .how-grid { grid-template-columns: 1fr; gap: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">PRISTINE<span>HOMES</span></div>
+            <a href="#" class="btn btn-primary">Get a Free Quote</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <p style="color: var(--primary); font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;">Omaha's Top Rated Cleaners</p>
+            <h1>Your Home, Spotlessly<br>Clean — Guaranteed.</h1>
+            <p>Professional, trustworthy, and eco-friendly cleaning services tailored to your schedule. We treat your home like our own.</p>
+            <a href="#" class="btn btn-primary" style="font-size: 1.2rem; padding: 1.2rem 3rem;">Book Your Cleaning</a>
+        </div>
+    </header>
+
+    <div class="trust-bar">
+        <div class="container">
+            <div class="trust-item">✓ Licensed & Insured</div>
+            <div class="trust-item">✓ Background Checked</div>
+            <div class="trust-item">✓ Satisfaction Guaranteed</div>
+            <div class="trust-item">✓ Eco-Friendly Products</div>
+        </div>
+    </div>
+
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Cleaning Services</h2>
+                <p style="color: #666;">Everything you need to keep your space perfect.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon">🏠</div>
+                    <h3>Regular Cleaning</h3>
+                    <p>Weekly or bi-weekly maintenance to keep your home fresh and tidy.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">✨</div>
+                    <h3>Deep Cleaning</h3>
+                    <p>A comprehensive top-to-bottom scrub of every surface in your home.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">📦</div>
+                    <h3>Move-In / Out</h3>
+                    <p>Starting fresh? We'll make sure your new or old place is pristine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+            </div>
+            <div class="how-grid">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h3>Book Online</h3>
+                    <p>Select your service, date, and time in just a few clicks.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h3>We Clean</h3>
+                    <p>Our background-checked professionals arrive and get to work.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h3>You Relax</h3>
+                    <p>Come home to a spotless house and enjoy your free time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to see your home sparkle?</h2>
+            <a href="#" class="btn" style="background: #fff; color: var(--primary); font-size: 1.5rem; padding: 1.5rem 4rem;">Get Your Instant Quote</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="text-align: center;">
+            <div class="logo" style="margin-bottom: 1.5rem;">PRISTINE HOMES</div>
+            <p>100% Satisfaction Guaranteed. Every Time.</p>
+            <p style="margin-top: 2rem; color: #888; font-size: 0.8rem;">&copy; 2026 Kwiky Sites Demo Site</p>
+        </div>
+    </footer>
+</body>
+</html>

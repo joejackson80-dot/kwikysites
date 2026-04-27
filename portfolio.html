@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Kwiky Sites</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        .demo-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .demo-card .emoji {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+        .demo-card h3 {
+            margin-bottom: 1rem;
+        }
+        .demo-card p {
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            flex-grow: 1;
+        }
+        .demo-actions {
+            display: flex;
+            gap: 1rem;
+        }
+        .demo-actions .btn {
+            padding: 0.8rem 1rem;
+            font-size: 0.75rem;
+            flex: 1;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">KWIKY<span>SITES</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html" class="active">Portfolio</a>
+                <a href="process.html">Process</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <a href="contact.html" class="btn btn-primary" style="padding: 0.7rem 1.5rem; font-size: 0.8rem;">Free Quote</a>
+            <div class="mobile-menu-btn">☰</div>
+        </div>
+    </nav>
+
+    <header class="hero" style="padding: 140px 0 60px;">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <span class="section-label">Proof of Work</span>
+                <h1>Industry Demos.</h1>
+                <p>Explore 20 niche-specific custom builds. These aren't templates—they're fully functional foundations we customize for your brand.</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="portfolio">
+        <div class="container">
+            <div class="portfolio-grid">
+                <!-- 1. Restaurants -->
+                <div class="card demo-card fade-in-up">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <span class="emoji">🍽️</span>
+                        <span style="background: var(--accent-lime); color: #000; font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">LIVE DEMO</span>
+                    </div>
+                    <h3>Restaurants & Cafés</h3>
+                    <p>Digital menu, reservation system, photo gallery, location map, and online ordering integration.</p>
+                    <div class="demo-actions">
+                        <a href="demos/restaurant/index.html" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 2. Barbershops -->
+                <div class="card demo-card fade-in-up">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <span class="emoji">💈</span>
+                        <span style="background: var(--accent-lime); color: #000; font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">LIVE DEMO</span>
+                    </div>
+                    <h3>Barbershops & Salons</h3>
+                    <p>Online booking integration, services menu, stylist profiles, and Instagram feed section.</p>
+                    <div class="demo-actions">
+                        <a href="demos/barbershop/index.html" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 3. Cleaning -->
+                <div class="card demo-card fade-in-up">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <span class="emoji">🧹</span>
+                        <span style="background: var(--accent-lime); color: #000; font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">LIVE DEMO</span>
+                    </div>
+                    <h3>Cleaning Services</h3>
+                    <p>Trust-focused design with quote request forms, service area map, and client reviews.</p>
+                    <div class="demo-actions">
+                        <a href="demos/cleaning/index.html" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 4. Personal Trainers -->
+                <div class="card demo-card fade-in-up">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <span class="emoji">💪</span>
+                        <span style="background: var(--accent-lime); color: #000; font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">LIVE DEMO</span>
+                    </div>
+                    <h3>Personal Trainers</h3>
+                    <p>Transformation gallery, training programs, pricing packages, and online booking.</p>
+                    <div class="demo-actions">
+                        <a href="demos/fitness/index.html" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 5. Real Estate -->
+                <div class="card demo-card fade-in-up">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <span class="emoji">🏠</span>
+                        <span style="background: var(--accent-lime); color: #000; font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">LIVE DEMO</span>
+                    </div>
+                    <h3>Real Estate Agents</h3>
+                    <p>Featured listings showcase, lead capture forms, and neighborhood guide sections.</p>
+                    <div class="demo-actions">
+                        <a href="demos/real-estate/index.html" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 6. Dentists -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🦷</span>
+                    <h3>Dentists</h3>
+                    <p>Patient testimonials, before & after gallery, and appointment booking integration.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 7. Lawyers -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">⚖️</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Lawyers & Law Firms</h3>
+                    <p>Practice areas, attorney profiles, case results, and authoritative consultation forms.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 8. Chiropractors -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🦴</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Chiropractors</h3>
+                    <p>New patient intake info, online scheduling, health tips blog, and wellness focus.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 9. Plumbers -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🔧</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Plumbers & Electricians</h3>
+                    <p>Urgency-driven design with 24/7 emergency CTAs, service area maps, and quote forms.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 10. General Contractors -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🏗️</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>General Contractors</h3>
+                    <p>Project-focused gallery, free estimate forms, warranty details, and review sections.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 11. Wedding Photographers -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">📸</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Wedding Photographers</h3>
+                    <p>Full-screen portfolio gallery, packages & pricing, and visual storytelling layout.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 12. Event Planners -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🎉</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Event Planners & DJs</h3>
+                    <p>High-energy gallery, booking inquiry forms, and social media feed integration.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 13. Auto Repair -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🚗</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Auto Repair & Detailing</h3>
+                    <p>Service list, pricing, booking, and before/after detailing photo showcase.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 14. Landscapers -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🌿</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Landscapers</h3>
+                    <p>Mowing & design services, project galleries, and service area coverage maps.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 15. Pet Groomers -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🐾</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Pet Groomers</h3>
+                    <p>Breed-specific pricing, online booking, and a gallery of happy pets.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 16. Therapists -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🧠</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Therapists & Coaches</h3>
+                    <p>Calming layout with specialty focus, booking system, and crisis resources.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 17. Tutors -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">📚</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Tutors & Test Prep</h3>
+                    <p>Results-focused bios, success stories, and free intro session CTAs.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 18. Yoga Studios -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🧘</span>
+                        <span style="background: var(--bg-tertiary); color: var(--text-muted); font-size: 0.6rem; padding: 0.2rem 0.5rem; font-weight: 800; border-radius: 2px;">BUILDING...</span>
+                    </div>
+                    <h3>Yoga & Pilates</h3>
+                    <p>Class schedules, instructor profiles, and membership plan management.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 19. Food Trucks -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">🚚</span>
+                    <h3>Food Trucks</h3>
+                    <p>Rotating menu, location tracker, and catering inquiry forms.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+
+                <!-- 20. Med Spas -->
+                <div class="card demo-card fade-in-up">
+                    <span class="emoji">✨</span>
+                    <h3>Med Spas & Clinics</h3>
+                    <p>Treatment menus, luxury aesthetic, and financing info sections.</p>
+                    <div class="demo-actions">
+                        <a href="#" class="btn btn-secondary">View Demo</a>
+                        <a href="contact.html" class="btn btn-primary">Get This</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container" style="text-align: center;">
+            <h2 style="font-size: 3rem; margin-bottom: 1.5rem;">See something you like?</h2>
+            <p style="margin-bottom: 2rem; color: var(--text-muted);">We customize every site to match your exact brand and business goals.</p>
+            <a href="contact.html" class="btn btn-primary">Request Your Custom Build</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="index.html" class="logo">KWIKY<span>SITES</span></a>
+                    <p>Professional custom websites delivered in 48 hours.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kwiky Sites.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

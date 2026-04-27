@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Kwiky Sites</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-form {
+            background: var(--bg-secondary);
+            padding: 3rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-subtle);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            background: var(--bg-primary);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-lime);
+        }
+        .contact-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">KWIKY<span>SITES</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="process.html">Process</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+            <a href="contact.html" class="btn btn-primary" style="padding: 0.7rem 1.5rem; font-size: 0.8rem;">Free Quote</a>
+            <div class="mobile-menu-btn">☰</div>
+        </div>
+    </nav>
+
+    <header class="hero" style="padding: 140px 0 60px;">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <span class="section-label">Get In Touch</span>
+                <h1>Let's Start Your Build.</h1>
+                <p>Fill out the form below and we'll get back to you within 2 hours during business hours.</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="grid-2">
+                <div class="fade-in-up">
+                    <form id="contactForm" class="contact-form">
+                        <div class="grid-2" style="gap: 1.5rem;">
+                            <div class="form-group">
+                                <label>Name</label>
+                                <input type="text" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Business Name</label>
+                                <input type="text" placeholder="Acme Inc.">
+                            </div>
+                        </div>
+                        <div class="grid-2" style="gap: 1.5rem;">
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="(555) 000-0000">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Service Needed</label>
+                            <select required>
+                                <option value="">Select a service...</option>
+                                <option value="new">New Custom Build</option>
+                                <option value="redesign">Website Redesign</option>
+                                <option value="ecommerce">E-Commerce Store</option>
+                                <option value="landing">Landing Page</option>
+                                <option value="optimization">Optimization / Audit</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Budget Range</label>
+                            <select>
+                                <option value="starter">$297 - $500</option>
+                                <option value="pro">$500 - $1,000</option>
+                                <option value="premium">$1,000+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Project Description</label>
+                            <textarea rows="5" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Inquiry</button>
+                    </form>
+                </div>
+                <div class="contact-sidebar fade-in-up">
+                    <div class="card">
+                        <span class="section-label">Direct Contact</span>
+                        <h3 style="margin: 1rem 0;">hello@kwikysites.com</h3>
+                        <p style="color: var(--text-muted);">Drop us an email and we'll reply within 2 hours. We're ready when you are.</p>
+                    </div>
+                    <div class="card">
+                        <span class="section-label">Quick Chat</span>
+                        <h3 style="margin: 1rem 0;">15-Minute Consultation</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Not sure what you need? Book a free strategy call and we'll guide you through the best options for your business.</p>
+                        <a href="#" class="btn btn-secondary" style="width: 100%; text-align: center;">Book A Call</a>
+                    </div>
+                    <div style="padding: 1rem; color: var(--text-muted); font-size: 0.9rem;">
+                        <p>📍 Operating globally from our digital studio.</p>
+                        <p>⏰ Mon - Fri: 9am - 6pm EST</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kwiky Sites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

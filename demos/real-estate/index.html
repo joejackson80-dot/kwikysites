@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elysian Realty | Luxury Real Estate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0f1c2e;
+            --gold: #c9a84c;
+            --white: #ffffff;
+            --light: #f4f7f6;
+            --text: #333333;
+            --transition: all 0.3s ease;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Sora', sans-serif; color: var(--text); background: var(--white); line-height: 1.6; }
+
+        h1, h2, h3 { font-family: 'Outfit', sans-serif; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+        /* Nav */
+        nav { background: var(--white); padding: 1.5rem 0; border-bottom: 1px solid #eee; position: sticky; top: 0; z-index: 100; }
+        nav .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--navy); letter-spacing: 0.1em; }
+        .logo span { color: var(--gold); }
+
+        .btn { padding: 0.9rem 2.2rem; font-weight: 700; text-decoration: none; transition: var(--transition); display: inline-block; border: 1px solid var(--navy); }
+        .btn-navy { background: var(--navy); color: #fff; }
+        .btn-navy:hover { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+
+        /* Hero */
+        .hero {
+            padding: 120px 0;
+            background: linear-gradient(rgba(15, 28, 46, 0.4), rgba(15, 28, 46, 0.4)), url('../../realestate_hero_1777314761217.png') center/cover;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+        }
+        .hero h1 { font-size: 4.5rem; margin-bottom: 1.5rem; }
+        .hero p { font-size: 1.3rem; max-width: 700px; margin: 0 auto 3rem; }
+
+        /* Listings */
+        section { padding: 100px 0; }
+        .section-header { margin-bottom: 4rem; display: flex; justify-content: space-between; align-items: flex-end; }
+        .section-header h2 { font-size: 3rem; color: var(--navy); }
+
+        .listings-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+        .listing-card { background: var(--white); border: 1px solid #eee; overflow: hidden; transition: var(--transition); }
+        .listing-card:hover { transform: translateY(-10px); box-shadow: 0 30px 60px rgba(0,0,0,0.1); }
+        .listing-img { width: 100%; height: 250px; background: #eee; }
+        .listing-info { padding: 2rem; }
+        .listing-price { font-size: 1.8rem; font-weight: 800; color: var(--navy); margin-bottom: 0.5rem; }
+        .listing-meta { display: flex; gap: 1.5rem; color: #888; font-size: 0.9rem; margin-bottom: 1.5rem; }
+
+        /* Valuation CTA */
+        .valuation-section { background: var(--navy); color: #fff; padding: 100px 0; text-align: center; }
+        .valuation-box { max-width: 600px; margin: 0 auto; background: rgba(255,255,255,0.05); padding: 4rem; border: 1px solid rgba(255,255,255,0.1); }
+        .valuation-box h2 { font-size: 2.5rem; margin-bottom: 1.5rem; }
+        .valuation-box input { width: 100%; padding: 1.2rem; margin-bottom: 1.5rem; background: transparent; border: 1px solid #444; color: #fff; }
+
+        footer { padding: 80px 0; background: var(--light); color: var(--navy); }
+
+        @media (max-width: 900px) {
+            .hero h1 { font-size: 3rem; }
+            .listings-grid { grid-template-columns: 1fr; }
+            .section-header { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">ELYSIAN<span>REALTY</span></div>
+            <a href="#" class="btn btn-navy">Get Valuation</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Expertise. Trust. Results.</h1>
+            <p>Your local market expert and advocate. Navigating the luxury real estate landscape with precision and passion.</p>
+            <a href="#" class="btn btn-navy" style="background: var(--gold); border-color: var(--gold); color: var(--navy);">Browse Listings</a>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <p style="color: var(--gold); font-weight: 800; text-transform: uppercase; letter-spacing: 0.2em; margin-bottom: 0.5rem;">New on Market</p>
+                    <h2>Featured Listings</h2>
+                </div>
+                <a href="#" style="color: var(--navy); font-weight: 700;">View All Listings →</a>
+            </div>
+            <div class="listings-grid">
+                <div class="listing-card">
+                    <div class="listing-img" style="background: url('../../realestate_hero_1777314761217.png') center/cover;"></div>
+                    <div class="listing-info">
+                        <p class="listing-price">$4,250,000</p>
+                        <p style="font-weight: 600; margin-bottom: 0.5rem;">782 Oceanview Terrace</p>
+                        <div class="listing-meta">
+                            <span>5 Beds</span>
+                            <span>6 Baths</span>
+                            <span>6,400 sqft</span>
+                        </div>
+                        <a href="#" class="btn" style="width: 100%; text-align: center;">View Details</a>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-img" style="background: url('../../realestate_hero_1777314761217.png') center/cover;"></div>
+                    <div class="listing-info">
+                        <p class="listing-price">$2,890,000</p>
+                        <p style="font-weight: 600; margin-bottom: 0.5rem;">12 Highland Ridge Dr.</p>
+                        <div class="listing-meta">
+                            <span>4 Beds</span>
+                            <span>4.5 Baths</span>
+                            <span>4,200 sqft</span>
+                        </div>
+                        <a href="#" class="btn" style="width: 100%; text-align: center;">View Details</a>
+                    </div>
+                </div>
+                <div class="listing-card">
+                    <div class="listing-img" style="background: url('../../realestate_hero_1777314761217.png') center/cover;"></div>
+                    <div class="listing-info">
+                        <p class="listing-price">$6,100,000</p>
+                        <p style="font-weight: 600; margin-bottom: 0.5rem;">92 Sunset Blvd.</p>
+                        <div class="listing-meta">
+                            <span>6 Beds</span>
+                            <span>8 Baths</span>
+                            <span>8,900 sqft</span>
+                        </div>
+                        <a href="#" class="btn" style="width: 100%; text-align: center;">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="valuation-section">
+        <div class="container">
+            <div class="valuation-box">
+                <p style="color: var(--gold); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 1rem;">Free Property Report</p>
+                <h2>What's Your Home Worth?</h2>
+                <p style="color: #aaa; margin-bottom: 2.5rem;">Get an instant, professional valuation of your property in today's market.</p>
+                <form>
+                    <input type="text" placeholder="Enter your property address...">
+                    <button type="submit" class="btn btn-navy" style="background: var(--gold); border-color: var(--gold); color: var(--navy); width: 100%;">Get My Report</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="text-align: center;">
+            <div class="logo" style="margin-bottom: 2rem;">ELYSIAN<span>REALTY</span></div>
+            <p>123 Luxury Lane, Suite 500, Beverly Hills, CA</p>
+            <p style="margin-top: 3rem; font-size: 0.8rem; color: #888;">&copy; 2026 Kwiky Sites Demo Site</p>
+        </div>
+    </footer>
+</body>
+</html>
